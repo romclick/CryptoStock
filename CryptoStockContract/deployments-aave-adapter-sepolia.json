@@ -1,0 +1,31 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0xB373AA306c7955831a7a1f6092C96f707cD610b6",
+  "timestamp": "2025-11-25T09:05:23.629Z",
+  "feeRateBps": 30,
+  "basedOn": "deployments-defi-infrastructure-sepolia.json",
+  "contracts": {
+    "DefiAggregator": "0x9F991Edc4eC9EF22E664D7dE9C38869Cd4cC08b6",
+    "MockERC20_USDT": "0xd6faef0e3D03282fd38B22980000C3b2FF3e0565",
+    "MockAavePool": "0x18f9f92b1A2286Bd18e839FF022989bEAd603d19",
+    "MockAToken_aUSDT": "0xdFF386e7F0654Ec11930842Bd0F32954FE38e9Fc",
+    "AaveAdapter": "0xf76a186766307Ed901E24726Dc1bd23EBbE10ee3",
+    "AaveAdapter_Implementation": "0xCFd0dA8b47B772e488890F268Edd0C4989b33A6d"
+  },
+  "adapterRegistrations": {
+    "aave": "0xf76a186766307Ed901E24726Dc1bd23EBbE10ee3"
+  },
+  "notes": {
+    "description": "Aave适配器部署，复用了基础设施合约",
+    "reusedContracts": [
+      "DefiAggregator",
+      "MockERC20_USDT"
+    ],
+    "newContracts": [
+      "MockAavePool",
+      "MockAToken_aUSDT",
+      "AaveAdapter"
+    ]
+  }
+}

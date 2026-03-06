@@ -1,0 +1,32 @@
+{
+  "network": "sepolia",
+  "chainId": "11155111",
+  "deployer": "0xB373AA306c7955831a7a1f6092C96f707cD610b6",
+  "architecture": "统一预言机架构 (复用已部署的预言机)",
+  "contracts": {
+    "PriceAggregator": "0x9F491D7e329BF6CfC2672F01dF9f856F45379034",
+    "TokenFactory": {
+      "proxy": "0xBc0B7928D8C46feE45381D03665334d5269e83e4",
+      "implementation": "0x1f6BA3cAD5606a6d86d4eC099A0EAfF871520c0E"
+    },
+    "StockTokenImplementation": "0x767E498995EDB3570C6Dce9ceB7A612a2d2b63A4",
+    "USDT": "0xDe3B210Ac92282a9a8c58Ed05A8C9Aa7df52df75"
+  },
+  "stockTokens": {
+    "AAPL": "0x49ffEc013173F6aD5Db5eA59EE97e5B526d81a2e",
+    "TSLA": "0x8A5a07f4581c68608b9495cE0300E057fa533229",
+    "GOOGL": "0x5C4Fb2A6958ed784E506C24635cF2900739f4483",
+    "MSFT": "0x7DCEC5cB091AFEeB9376Ef05BBe281cd44027952",
+    "AMZN": "0xeBE2d15A71CAB49EDaf0B6b993eE5D8d329Bac9C",
+    "NVDA": "0x9Cbe9a4Cc186F35889fb0FA21167A4AfAd73aE32"
+  },
+  "priceFeeds": {
+    "AAPL": "0x49f6b65cb1de6b10eaf75e7c03ca029c306d0357e91b5311b175084a5ad55688",
+    "TSLA": "0x82c4d954fce9132f936100aa0b51628d7ac01888e4b46728d5d3f5778eb4c1d2",
+    "GOOGL": "0x5a48c03e9b9cb337801073ed9d166817473697efff0d138874e0f6a33d6d5aa6",
+    "MSFT": "0xd0ca23c1cc005e004ccf1db5bf76aeb6a49218f43dac3d4b275e92de12ded4d1",
+    "AMZN": "0xb5d0e0fa58a1f8b81498ae670ce93c872d14434b72c364885d4fa1b257cbb07a",
+    "NVDA": "0xb1073854ed24cbc755dc527418f52b7d271f6cc967bbf8d8129112b18860a593"
+  },
+  "timestamp": "2025-11-25T08:56:54.039Z"
+}

@@ -1,0 +1,4305 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0xe7a8274Fc62AAE5EC6a23d1337390667287eb8eB",
+      "txHash": "0x448f577f04358f20f6b82ce8541e01d73ceb9b6176342c945f1b35fac0dba383",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb7725d576c62Bbb04369A8246C99e0381BCA23a9",
+      "txHash": "0x338b189e0e8567e3368bafe6f43c1b29e85789a5fb7e803f8edf57f1f96ae837",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf849f99EBDF89eA1b0439Fe5fF7D602B57E74B82",
+      "txHash": "0x4ae4f95cf497cc689e3315855ddcaed2a4b5184824deb8b5b80cad943edf26e6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBA70C7773aFdFD4542948FaAD97bDdEA478990aA",
+      "txHash": "0xb258981009a8d74bcd166a0ef58eabbdc306421c373d34e781e35e146f8ef157",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc0d2d44134F92C134e214fF75F2306A3D5a1578B",
+      "txHash": "0x35de0baba4b40416b89cacfe231f1f8d59616e953397f8dbc5649a89c58add33",
+      "kind": "uups"
+    },
+    {
+      "address": "0xE982198171290DE4C6D0867d1d97ac51b90586dE",
+      "txHash": "0xbf83f06a433cc8292f42ce60f8001a1cdb822ec00bb48404a9005b3ddab0b82b",
+      "kind": "uups"
+    },
+    {
+      "address": "0xbe00900f1037620C6e2B2b9aFd06Cf31C06F37Eb",
+      "txHash": "0x1abc2ef610b0d8eb45531971b3251c7605164e78942d4a0879cf4c634ec6c03e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xEca7dba416804b0035D7fE440cf3798ee1A71935",
+      "txHash": "0xd6ae22283b0923ece9430cf825dc3eddf96a844a8d429c64edc3e86ab2553f12",
+      "kind": "uups"
+    },
+    {
+      "address": "0x4bc6E53F70906c5f006d353e539aFCE20f3d5195",
+      "txHash": "0x04675727ef7f34a90be3cbf0c5def2d6fa3c44ad5999678fdf18d411c6127ad0",
+      "kind": "uups"
+    },
+    {
+      "address": "0xD3230A0aa59dC24c10f3c734190Ab2C8da1FBc6F",
+      "txHash": "0xa4fca3d321247d6afaa4768040231581ebfb60b976e1ff6e84cfc8cbb56bed08",
+      "kind": "uups"
+    },
+    {
+      "address": "0xFABFf885c74FA67c0A921354C7B5ef6a67828645",
+      "txHash": "0x04ed252ee3ed95cb6e6f833c7a0260f2f1971ad7410b45aa573e7bc055c4b53c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2ac1b903935Bc6e316d4b9717C3632e51Ad14fBa",
+      "txHash": "0x25f4bcce3d6a9828581f8f7f399556554bf436f60238895b6f2ce3337c13b405",
+      "kind": "uups"
+    },
+    {
+      "address": "0xFF91BA309e0cBf837B83B624c2553Ee38E1793Bc",
+      "txHash": "0x300899841a888b2a93cdbeefaaceec41fa0b6607142085e7303e74eb430d6d29",
+      "kind": "uups"
+    },
+    {
+      "address": "0x15BaC5Dc144B7771B70A942Ba6B127E9B53e3021",
+      "txHash": "0xbf8039db7beaa9b47d82700112bce528d3e2fcb7cc100f8f14421be90429d39f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA40d909e3A18AA291199cA5e94CE4c7D78dA47eE",
+      "txHash": "0xe99adfbda841c01cd7209b38246f45dcbeeef777c46acf9eed08e8a273e03277",
+      "kind": "uups"
+    },
+    {
+      "address": "0x54f318Cb4224aCedB97D11eB62C282ba167C17A1",
+      "txHash": "0x2e1aaac1ef8938d698cf8e954e1a0fc2125987f3311505497160f49d2fb0f81c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x8d91CfD657bDc216ff04AB1dBDB08278ceCbEEB7",
+      "txHash": "0x5409753213d1371a73792a61e15de9c751d570c8e793810a560ea6db59108efb",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3E7DE1D930a230c800E562990CD299C551Dd0573",
+      "txHash": "0x54163ae86b2e083893850f8f4b03c45f3ba21de9861465fd34897d0f667b902e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF479Ff53EebC590995dA4Bb20856A58c0390797C",
+      "txHash": "0x09f8a4e99543b6286fb1af9b63108514afc0b58ac25579827c2c60a86809d7b7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1ede5DD21E7AF9C648e243Ef0f41B163448F8c20",
+      "txHash": "0xad0a63769302f788b109f5ab8c5346ff1f5ca5f2421bacd31d040367144af455",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0ae3E61892b47554E4514c4Da1b053555f1d51e7",
+      "txHash": "0x6d8dbca0b0d03d8f3d1a043b46c5cad9fb92d9c3055ae0f226f2ef3e1b11fd6f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb8bCD6c127Ea3557c630e7AF2F17807E1FBF72D3",
+      "txHash": "0xb6d0dc7f4480a6d9f2ce40a6231ad47640e36d02f19f17795c7e03f94a20940c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x326cAAc7e8dC9f50d9b6Db8D13BC58ab082fb484",
+      "txHash": "0xaf852250daf3e64f8c6ee33c60234409cc0c4214f69e7b7214aad85d3f3a6e38",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb58475a2a0e4dF74898BbfcDEF025996d881C42d",
+      "txHash": "0x3a82c346876d1a760fe393844f5e144ad161885cc9d37d96665759bcbd1f89ae",
+      "kind": "uups"
+    },
+    {
+      "address": "0xaD45CfaD61078FC3Bb47ED5cCA5993667C5e64b9",
+      "txHash": "0xaaa3e1d4bfb6b864f9405dcee2c33b38469290d73546ff7aad6a7639eab17a8d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xa163e69CCE129565b4A0D5e951dc21C0e60ac20e",
+      "txHash": "0x9dc3c41bca30eacfbfe33889646573793e67d314c7cdebd4df4e586d1bff2eb0",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1D9db6453Fad2ecD711D43BcC3742E8b2d4B9122",
+      "txHash": "0x109255f572b26d9e5494971ffca4a96543429c29a1b64677a57c798d802618ef",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7D2693458B9f8fD42FeC5DDfb6aEeF03381Bf3EF",
+      "txHash": "0x897e0110054966bdfc3bd75e0e61422f0bcb73c704ce1e1c2499460401f2c8bd",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBeA529369646D7812d10f3eDb5BaEEe273F06F2d",
+      "txHash": "0xcbccef0c39de57a599ea223c4b1ffaf7245994ede73b0b7f762d180eacec0a47",
+      "kind": "uups"
+    },
+    {
+      "address": "0x080e069893E3048a24238Cd7b7a8e25Ab0149c46",
+      "txHash": "0xb8f658a6f50233787e0ee8375196ed9c141dc335563af864ea938e9bc2148be5",
+      "kind": "uups"
+    },
+    {
+      "address": "0x43ED48A0be7d820f804A93d8e3C7Eb31Ecb43991",
+      "txHash": "0x83b79b561f442d382aee489a2162eea15acebe0d1e43faba662b8a31af942783",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7CFca810212354217DC44a78794C1D428cD8A895",
+      "txHash": "0x7d94deb46e77a53f0859736a25c5d4ce314daf263a5db8432d4b628d25735037",
+      "kind": "uups"
+    },
+    {
+      "address": "0x6f0cfdAfe8B0de883eEa69d976e8FF4A4FD9DE28",
+      "kind": "uups"
+    },
+    {
+      "address": "0x071304F5010BDdC9665c2666b6B930d7a60cf5bB",
+      "txHash": "0x27f0df2b814e268bf025655ce8f7d7ed08171fe0d7be4c84fe800fb295547da3",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf5E1a44A68815fa627c1588e071fd089478aEB9C",
+      "txHash": "0x83e71b9ef6a6f663a6b4e7bc11dd55a2f90e093d941c79afc0ae40f8a6278a7e",
+      "kind": "uups"
+    },
+    {
+      "address": "0x34448d44CcFc49C542c237C46258D64a5C198572",
+      "txHash": "0xde61804de36a0c79c50203005cb7d4b2f9b5d4496ca9443ffd3ae05eae5cecbd",
+      "kind": "uups"
+    },
+    {
+      "address": "0x757c1Cb40EB4D72618161C51506701FFe6dF0a11",
+      "txHash": "0x0271c5758de3f985e75d07dfd6c602f26acb4f4115e6aafbbf88fd2c03dcb239",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA2ea5FD3204c47a94209DeaEa8A8D1b45796fE7B",
+      "txHash": "0x3218bbc5d938bda3954befa197d97182aaba55d1cdd1e5e25a2722fb385570d2",
+      "kind": "uups"
+    },
+    {
+      "address": "0x282301B1494539cD6e3157207802fA239D2e9b11",
+      "txHash": "0x1518a17fa1ed1edaa55e4cc880bdd03fdac3c74e1c0b0ec629490a7e0827a8fc",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9e2fa29C0A79dF98955be0e53ADbC45185ECD71a",
+      "txHash": "0x8d37557b7a5349dcaf4f259d1161041883310743adf5f6bb9f53e999f9c495ee",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0cb64481a2CdEfB998e993b15972ca1E841219f0",
+      "txHash": "0x2d9e0336980947135dde91fa628deadf1028d59139cb147ecfc0224d85ef6f84",
+      "kind": "uups"
+    },
+    {
+      "address": "0x082b0fAb8011a3a6BE3ad0C54224eD349d101235",
+      "txHash": "0xda05f701b05a3e064a04003088224763dd321021199030163486c0f088379c2d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5760141168eE56a8A3A0bB00D5f1aEeB22f3a122",
+      "txHash": "0xb9d3d6b0de2cbb16c6e4bfc68251e14c1c63380711964a7c7ca7e55de05dd0e4",
+      "kind": "uups"
+    },
+    {
+      "address": "0x486AbF7FbF49FDbdd5dCa6dE2381951635861c41",
+      "txHash": "0xdbdd7c5ef0fc9a54e44eaf85f53ce7f59edc2bd9bddf663412d5c460764b83db",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7bE5d00352409024357a271e5E9B9f8E10e7F39c",
+      "txHash": "0xac13976ff8bf4579f193fa0851b97b5411871aa76f6aca3d4e8d6aa1060cbe46",
+      "kind": "uups"
+    },
+    {
+      "address": "0x3fFb92E74Aca0Df0506a951A3274f2fFD64dF1B3",
+      "txHash": "0x0d1b5a0700ec6af185759c8264f75e7ad676e866ac9b993054e5d6accdb61a9b",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd45e7BA407f060410cB3e86f7Be143DD3038E2a8",
+      "txHash": "0x09aed6c4d2020ff17f9a321bb8c9d68465d58204b008e20d1220d733641bc7f6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA37DA24764518f94CA4c1cCe0acDB1Dc85A992bd",
+      "txHash": "0x0e65890b19ade3310a3402af19e37c3f6cc313bc5034c600d62b8f1d84f53d83",
+      "kind": "uups"
+    },
+    {
+      "address": "0xCaD010082eaC3214ee16B8f0A1912ce035263F9d",
+      "txHash": "0xd54a6a87537f7ea1c7c4d877f194b524d5b8b0ed1298ef8b6d7ae43c1b5ef312",
+      "kind": "uups"
+    },
+    {
+      "address": "0x619e85637933b29F5d63Ee7bd37A1d2b05c5BB66",
+      "txHash": "0xecbc7a88838bca6e145d1b2f791be438b9dc053d9bb75959b492d20a80eb32ff",
+      "kind": "uups"
+    },
+    {
+      "address": "0xEb9522507eC6dC6025593dB79E92725CC56c11D3",
+      "txHash": "0x9860303c9a70ea9e93946717b6b331096120fc95626f78f5f9f255237162b29d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x6d0007C6a7E374c258C2E4831c9e9D0830192e77",
+      "txHash": "0x51b44c6d2d4f90036ccbb0339e4a595db76aea7b3ff42ede67f9b44f61d4cfe6",
+      "kind": "uups"
+    },
+    {
+      "address": "0x88D45c1eA464a7762eE7e2a033387e62924a2d11",
+      "txHash": "0xad43174ae56ab7ccf92463ce37bb741b72d30b1aade2cafb1fb2fc13b9677f9b",
+      "kind": "uups"
+    },
+    {
+      "address": "0x438F03Da33B3e94B1e61d2166d5978b7B71eEF76",
+      "txHash": "0x02a7abccdbe42f4cffde2287c596f9ddb389cb0810ada5b022adbeb042103e39",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA0d99c0B57Fa70c593CcBe6269AD6F7718cEeF67",
+      "txHash": "0x74263ecf6ae62f3b0cd8c1bbbfbd9a2ad89e2f3c6ab234162a5189cb517225dd",
+      "kind": "uups"
+    },
+    {
+      "address": "0xdC0a2574B8b56a894BE360E8495dd5e57472dda9",
+      "txHash": "0x68fa804eff7d3f41ab7ece55b5e80f816cbfc7976fbcdf917563dd8e1f71d2b2",
+      "kind": "uups"
+    },
+    {
+      "address": "0x43C83cE19346e2148A18aE44315f03de20203ff3",
+      "txHash": "0x7420789428c9d8232d90b15289c01f580fad344d9c10abab290923273f1c3d6f",
+      "kind": "uups"
+    },
+    {
+      "address": "0xc84cCaDa821939902e7f3D728440e193d6903fCb",
+      "txHash": "0xfc01de5ba546760499e9b027bbebcf4fd7dbf746afb5dabcdf38531498ca2dbb",
+      "kind": "uups"
+    },
+    {
+      "address": "0x73DbEb54692d6eC593891CC6E675642EDC72a671",
+      "txHash": "0xf7466425b5bfc82f1934a71c1b6ec29688a265f6210f57b9d57fb3901b06c9d9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x92FDC0bb19d94C69aA2fAC975CBd5D28dDc1D573",
+      "txHash": "0x3b6b468996bd4cf34c61c17560b39b324e685fe9e2a75a8b7927b57866b2fc11",
+      "kind": "uups"
+    },
+    {
+      "address": "0x66d3336ccEd029e1112985b873F6c9E98E919b82",
+      "txHash": "0x45fb3342641b28b1cd1063765168ba6f2853b7da8e5c36a0d429245ec99f061e",
+      "kind": "uups"
+    },
+    {
+      "address": "0x57A7875E46775a906D0366eD050240656BCD42f6",
+      "txHash": "0x611aac0fdfc35c7e77a2c9ac476c43e703b3383cb803ffb0ff8a63872283beb7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x92EB5f1471b3483584b1908AD55418961561cc12",
+      "txHash": "0x766ba9329676cfff4b8462d67db2211d4bc28815a830e25a08705501d8ced948",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb73e6d9f5689959F7645B44BC30DF19862333fD7",
+      "txHash": "0x040bfe6e4b1cf08da36736739ca11ec5ff12674f138f8a3de391e6edfecdb241",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb2D825DE44Cdcb8530fCB7Dd929Cd92474B805F8",
+      "txHash": "0x37014e58077381389cd94c240bb92eda4e2b4000482ceb3f45b6848a006919a4",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7b5AF42f9A7EfaC3b3c3EBd283E15a2CA1e22160",
+      "txHash": "0xe05fc9364579aabee3625ec88d14776ce77fc05f77ce555be42e5925dafc6636",
+      "kind": "uups"
+    },
+    {
+      "address": "0x06a9C5994C8C79a16D514952B6d9d9c6739856Dc",
+      "txHash": "0xdfc22a775614115fa2d01ab2ff7ea525abd46f65343ab47b51dd390f552e65b4",
+      "kind": "uups"
+    },
+    {
+      "address": "0xEf3bB3e03251533cE0609530f742F1FFA3766EBB",
+      "txHash": "0x2d0aa93661171c685710816ba09dfbe3197e41049a3516db54d403325eb9ef3c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0f330Fd1215E66CE8aFbb0E17C1941C1B67C9797",
+      "txHash": "0xdc901496ef005f79d7c1fe92a9a18455297e4507c834880f5baf80f7ab9fe73f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7d3D948aBf92542EB5e505829b1B6EB8Cc11C397",
+      "txHash": "0x72024898d99e6f0e122152c9df5cb66d7a97b54378c4f05f9f37dd65bebdbc44",
+      "kind": "uups"
+    },
+    {
+      "address": "0x33b5398556Ba3A4FB3D4FBB62Aed28831A40b866",
+      "txHash": "0x43c91437992d4c32eac74717d91d852e00932fda715a0b65c31f6b55dd679702",
+      "kind": "uups"
+    },
+    {
+      "address": "0xF8525554Ec63Ca09b27bFDA6De7f81326A6796B3",
+      "txHash": "0x259efdfae7955152093256950a3681d8a8826c561e55c347f41c2cd410a9c6fb",
+      "kind": "uups"
+    },
+    {
+      "address": "0x33aA7f415F1147D42Fd74a1746Cd628256D3556D",
+      "txHash": "0x4a565afe450bd267c342c0ef8095285bd7286efc4e2fa5af9ad5ba916a7de7c7",
+      "kind": "uups"
+    },
+    {
+      "address": "0x1c05e8E2D9088abBe7062B3cc5C25d4Fb6E530D2",
+      "txHash": "0x5be58691f24ee22e043372dd8317bbb51cf6259e6e866eb6f57d9dda69423e4e",
+      "kind": "uups"
+    },
+    {
+      "address": "0xb85DB3EE843bc9B579c4979227Bb18ebb2976AfE",
+      "txHash": "0x03b6f82ed0e1bfd7cccd04223b5d857e2a2d4c30ed9a356eb0f9cd88a1448519",
+      "kind": "uups"
+    },
+    {
+      "address": "0x729A05f7a9C276A9A699E5E19D22455E4304133A",
+      "txHash": "0x1a597e0cff56676434db23d20d2ccd4a71857db7cf94c2f371992ee746575cae",
+      "kind": "uups"
+    },
+    {
+      "address": "0xD93D27d031FdF461288c904688Dd78D6902eA315",
+      "txHash": "0x029fa2df6ada7f71a58bf4a166ef4e87d57ff3e7453d2fc0f20310219c4b059c",
+      "kind": "uups"
+    },
+    {
+      "address": "0x330D6fD9f1CFdbaa5702D4edeadfAa625A49a005",
+      "txHash": "0x32340c73548b4f07a1cf6ca5504f4460a7f3cd628b671fc48eab93a3ef3b719d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x501989C920Cd1fd7D4d8754cF046c566aF0bBE61",
+      "txHash": "0xe822f22dbb137c7dff55ffc105a268e022ef63747112b22e02ddbd3760f9e0bc",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2A3409ff86E50058DD2409C9CE30C34f55633e6d",
+      "txHash": "0xae0187238e209e56c3b97699d088146679771f70fbf242bdb1e9d8ddf95f58f4",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7AdF247Ca155EbFaFa662C001F1c0c7bB88DB080",
+      "txHash": "0xeb3fa64c34a7042e036d4a92f0bc5ab67cb490faa0e38db65d1db4c13099a1d8",
+      "kind": "uups"
+    },
+    {
+      "address": "0x7dFB5DA567637DD31a9225FD85d8dCbee4894f33",
+      "txHash": "0x1a4f84b37e224f1145f7f49113c03c605705e456c86444d03e8116655366c0d4",
+      "kind": "uups"
+    },
+    {
+      "address": "0x29E244e228Fb07415992B0462aCe9710a249b293",
+      "txHash": "0x1f9d449875261aa5d851712b1e3b585a7136eec74295a19d618b09e175815ba9",
+      "kind": "uups"
+    },
+    {
+      "address": "0x0Da05F4753534669dCE540C1Bfc348f6728Bedb3",
+      "txHash": "0x57856f0d4cbfeb1fab0bdd2bafdb9823362415a5412a56bd5472ce2bea97073c",
+      "kind": "uups"
+    },
+    {
+      "address": "0xC9AC3788202ECCBc5449869C9a3195eeB0990dC9",
+      "txHash": "0x8786e15bb0676b5c214e0a52621869a4a3f0447f9663bb38a6659561d9306a50",
+      "kind": "uups"
+    },
+    {
+      "address": "0x22F59114B635bD9bE6732C9aDE8B9c27C670Dcae",
+      "txHash": "0x57804b428b94fdfe8671ae0a30c017b58ef2e5b4323db6f7bc777e88fed81ab2",
+      "kind": "uups"
+    },
+    {
+      "address": "0xADAA9EC5Db53b29da8bF198Bd739F8aC6E1C6647",
+      "txHash": "0xcc6d5488cd201914366c4cdaf0c6523a4fac20085fc81142c54c20b02ab35d56",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9B745fBf1D72E81f65bD0b0Dbe0eB1F67d88EB4C",
+      "txHash": "0xf829d5e726524eb8dc8a9ad25b77e50fb475701cf34e39f4cfcd4ee8f577f475",
+      "kind": "uups"
+    },
+    {
+      "address": "0x80fCB4C54790BE282cf700399dF043FF315d3048",
+      "txHash": "0xad9d62d18e41f0c0ae3c0902b5414ff45864dc31fa0d144d030a26e6b5690f8e",
+      "kind": "uups"
+    },
+    {
+      "address": "0x46b6aB4DaEBb5F020AefB9218EeC8a89d2b4717E",
+      "txHash": "0x4c9a2354972509f65709d2f3d501b227bedc2b6f9d1ee8c1104a6478b202704a",
+      "kind": "uups"
+    },
+    {
+      "address": "0xfB1B6C641F5BBfB4d70fC852aE6Dbc99777324A1",
+      "txHash": "0xa77ed6c3e7defd816be85ad9e7646d32bda466b24b8505576bb37409d9497725",
+      "kind": "uups"
+    },
+    {
+      "address": "0xbe526796f8130F56dE156f5cAaE8F46C96059416",
+      "txHash": "0x2df665ab5aa841a4a59665c3128075201b79659c09bc55e411088aee7131dbec",
+      "kind": "uups"
+    },
+    {
+      "address": "0x05516c9b19830Afc4DD49c401a2D6A7b9c3Fd391",
+      "txHash": "0x528e891f87b07e01a3e3f12d7b31df414fe1b3a1b8832dca5f505510d928903d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5DA5B533Af66c614aFE6C8CD9710dF73EFA48399",
+      "txHash": "0xb0bca440df989090aeef1190a96d34eb2fe9eb92d7e188e61f9611cc1242b7a1",
+      "kind": "uups"
+    },
+    {
+      "address": "0xe2e0aC10A1EEE33382BcE32D3dE374C8833eA0ae",
+      "txHash": "0x979ffa67a62a7a28b5dfb3f9e0cd8ceb7b5f3bbc01042886dd24e8b4b04fa15d",
+      "kind": "uups"
+    },
+    {
+      "address": "0xd36d1FFB1d032Ed48f74A0944E194a132f70b6C2",
+      "txHash": "0xbae015d22bf76b4f9593a88003c1c857f499c3cf79f174a9703943ce9b8b69b6",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf8d4558CEeF0D07aFD4A4F93689ba999d9151570",
+      "txHash": "0x0e1d7bba078e3c189dad52a6171f5604376819f2d2127f3b856e8a882f2981a5",
+      "kind": "uups"
+    },
+    {
+      "address": "0x885D8317087e292F713d2FFfb9B9E74D49a7cfa0",
+      "txHash": "0x39c8d9d7dc081e3e683e066e69ba14a785aee8234949853289d6d6d772efcc55",
+      "kind": "uups"
+    },
+    {
+      "address": "0xe0E1216442190DEc68830ae751E7b20097626a14",
+      "txHash": "0xb13ea085e8eaed7b24e827eeffb7db2de9977dd47b900dd2a3f42b6a1b7f769a",
+      "kind": "uups"
+    },
+    {
+      "address": "0x83DeBDd1C4F17FE5494418B26DDc5872ecaF0a6B",
+      "txHash": "0xbe7d09ed00cceda161a75e60dbdfaf8f3e570f5a9dc9281780b5974d6c671eda",
+      "kind": "uups"
+    },
+    {
+      "address": "0xA192cB15D1534A6f23C5eD915EF6Ae3fAD628e3d",
+      "txHash": "0x3e950a26e27c43ed2cb51bf7065aab4bcbd4f78eab90acf1dc0c4ac87705ac00",
+      "kind": "uups"
+    },
+    {
+      "address": "0x5dE244667Cc689cb070695d745861F4d7a032CCc",
+      "txHash": "0xf93670a57cae9ce6866ce562fc31dac4b02d819d074bfe21535dba433d85d38d",
+      "kind": "uups"
+    },
+    {
+      "address": "0x352E86FE7699A3961aB14f07E675B39Bf828Be89",
+      "txHash": "0x89bc136b7af2a284d3da1e8028c27059cfa72b1bf7fc648031b3cecf7e8cbb34",
+      "kind": "uups"
+    },
+    {
+      "address": "0x2902dde7544b05a3b5e885820d680a5060BaA85d",
+      "txHash": "0x941e94ede0b0ed68e07ef41366c441d3060e08a4452ad9a31c0696c43481917f",
+      "kind": "uups"
+    },
+    {
+      "address": "0x9F991Edc4eC9EF22E664D7dE9C38869Cd4cC08b6",
+      "txHash": "0xb334fb1016eb07b21b116037ecd1773de23db8f4d8df6778e5067a79aa292e33",
+      "kind": "uups"
+    },
+    {
+      "address": "0xBc0B7928D8C46feE45381D03665334d5269e83e4",
+      "txHash": "0xe2702a26f42294f21b5a8604ab2dd0b08a1d4450d620d3ce02147b3982437891",
+      "kind": "uups"
+    },
+    {
+      "address": "0xf76a186766307Ed901E24726Dc1bd23EBbE10ee3",
+      "txHash": "0x634d5dc1870f4b3af689ddb77bbf9b0326f2cdff7c90f3c84693b53e16f96960",
+      "kind": "uups"
+    }
+  ],
+  "impls": {
+    "06dcb322c0f45f1dd59a2b1ae2117f16782e52b2029296e75a3c54f0429129a7": {
+      "address": "0xAD5f281CDb7bc55Da007C88E1C828bF17Db3C573",
+      "txHash": "0xd3a1f2fef0f41baec001cabec3883a4356bdc31f7a73d409aa783c8b7a3a13ec",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pyth",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IPyth)3360",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:11"
+          },
+          {
+            "label": "symbolToFeedId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:14"
+          },
+          {
+            "label": "supportedSymbols",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:17"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IPyth)3360": {
+            "label": "contract IPyth",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "96837de87b5a32b7db5efd14143adce088768b78bc4635409bfe7d44505d7b3a": {
+      "address": "0xab450ea66884762Fa645C6D0c48dBc4219f585D9",
+      "txHash": "0x7a34d4d849a0394dfb8722b3db657f25a99842d7a6053a94c63676baa4a5edff",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "tokenBySymbol",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_string_memory_ptr,t_address)",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:13"
+          },
+          {
+            "label": "allTokens",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:19"
+          },
+          {
+            "label": "oracleAggregator",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:22"
+          },
+          {
+            "label": "stockTokenImplementation",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:25"
+          },
+          {
+            "label": "usdtTokenAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_address)": {
+            "label": "mapping(string => address)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "4f87617da1d66bf70423e16449f909ab10e505dec7b65d2bcdb64dda1cbb8b15": {
+      "address": "0xB7fd1EbBbD2065080e57E39f31BA5D396a4Ab4Eb",
+      "txHash": "0x9a8742a95657e6d1a215e76444d3c7e12c8ba9dedecdbaa7c49165a0290ab613",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pyth",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IPyth)3360",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:11"
+          },
+          {
+            "label": "symbolToFeedId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:14"
+          },
+          {
+            "label": "supportedSymbols",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:17"
+          },
+          {
+            "label": "updateCounter",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:22"
+          },
+          {
+            "label": "adminAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:26"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IPyth)3360": {
+            "label": "contract IPyth",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "ee249c9c4fe23cd7d2a5705cdbe6f3e82ecef4a35e4a7825e575af6c413959e1": {
+      "address": "0x1444deBbB08458251C0fe5bD04d92BA08aF29226",
+      "txHash": "0x92ec039b599dfaeb876f1facb359afac2e6433a82d95aad0c3e2a7c9071171ef",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pyth",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IPyth)1594",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:11"
+          },
+          {
+            "label": "symbolToFeedId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:14"
+          },
+          {
+            "label": "supportedSymbols",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:17"
+          },
+          {
+            "label": "updateCounter",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:22"
+          },
+          {
+            "label": "adminAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:26"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IPyth)1594": {
+            "label": "contract IPyth",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "a28dd25647e88abc4b6e197b55e1b9e10dda5eef63b54487c6abd6701cb7271c": {
+      "address": "0x176152b6bb675b0aDEccFA75f5a3EF02F077ca80",
+      "txHash": "0xc52756c681fe056113caf7500ff78b3c49b1baec8c26e76cd505f1793a504cb4",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pyth",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IPyth)3360",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:11"
+          },
+          {
+            "label": "symbolToFeedId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:14"
+          },
+          {
+            "label": "supportedSymbols",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:17"
+          },
+          {
+            "label": "updateCounter",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:22"
+          },
+          {
+            "label": "adminAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "OracleAggregatorV2",
+            "src": "contracts/OracleAggregatorV2.sol:26"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IPyth)3360": {
+            "label": "contract IPyth",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "d5b62487ea8119da352ec9eb36d76ba797a6533d66a76edfc85082b629048fac": {
+      "address": "0x19b9493422e360d1EcbbF736A7BfFbb9eE6E7e40",
+      "txHash": "0xe2f8e7ffffc2571dab4f9998d911e730b8f98e4d2278f25e5c1ac1b43ebd382c",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "tokenBySymbol",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_string_memory_ptr,t_address)",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:13"
+          },
+          {
+            "label": "allTokens",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:19"
+          },
+          {
+            "label": "oracleAggregator",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:22"
+          },
+          {
+            "label": "stockTokenImplementation",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:25"
+          },
+          {
+            "label": "usdtTokenAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_address)": {
+            "label": "mapping(string => address)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "3a948cf0567a8f2299c26bbb14c8dc292c2ea20e1eb9a681f932c91a2f038ba0": {
+      "address": "0xe05250F1e5244fAF37DE13960269538d02376f34",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "oracleAggregator",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(OracleAggregator)4758",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:38"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IERC20)2735",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:39"
+          },
+          {
+            "label": "stockSymbol",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_string_storage",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:39"
+          },
+          {
+            "label": "minTradeAmount",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:40"
+          },
+          {
+            "label": "maxSlippage",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:43"
+          },
+          {
+            "label": "tradeFeeRate",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:43"
+          },
+          {
+            "label": "feeReceiver",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_address",
+            "contract": "StockToken",
+            "src": "contracts/StockToken.sol:44"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(ERC20Storage)222_storage": {
+            "label": "struct ERC20Upgradeable.ERC20Storage",
+            "members": [
+              {
+                "label": "_balances",
+                "type": "t_mapping(t_address,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_allowances",
+                "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "_totalSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "_name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "_symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_contract(IERC20)2735": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(OracleAggregator)4758": {
+            "label": "contract OracleAggregator",
+            "numberOfBytes": "20"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC20": [
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_address,t_uint256)",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:33",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_allowances",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:35",
+              "offset": 0,
+              "slot": "1"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_totalSupply",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:37",
+              "offset": 0,
+              "slot": "2"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_name",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:39",
+              "offset": 0,
+              "slot": "3"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_symbol",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:40",
+              "offset": 0,
+              "slot": "4"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      },
+      "allAddresses": [
+        "0xe05250F1e5244fAF37DE13960269538d02376f34",
+        "0x3230a408d840A15dDB065Cf052029bcc8796E6f9"
+      ]
+    },
+    "a1195dfeb53da4426df834dbe9a5f1ce9b391834fd760d675a7350a0d8d03833": {
+      "address": "0x3230a408d840A15dDB065Cf052029bcc8796E6f9",
+      "txHash": "0xdc52256df8965be96a8ad4770bba16b1f41cdfe0fc1c50b9c61e299c85ffcf78",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "oracleAggregator",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(OracleAggregator)4758",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:21"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_contract(IERC20)2735",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:22"
+          },
+          {
+            "label": "stockSymbol",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_string_storage",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:23"
+          },
+          {
+            "label": "minTradeAmount",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_uint256",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:24"
+          },
+          {
+            "label": "maxSlippage",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_uint256",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:25"
+          },
+          {
+            "label": "tradeFeeRate",
+            "offset": 0,
+            "slot": "5",
+            "type": "t_uint256",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:26"
+          },
+          {
+            "label": "feeReceiver",
+            "offset": 0,
+            "slot": "6",
+            "type": "t_address",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:27"
+          },
+          {
+            "label": "upgradeNote",
+            "offset": 0,
+            "slot": "7",
+            "type": "t_string_storage",
+            "contract": "StockTokenV2",
+            "src": "contracts/StockTokenV2.sol:30"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(address => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(ERC20Storage)222_storage": {
+            "label": "struct ERC20Upgradeable.ERC20Storage",
+            "members": [
+              {
+                "label": "_balances",
+                "type": "t_mapping(t_address,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_allowances",
+                "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "_totalSupply",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "_name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "_symbol",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_contract(IERC20)2735": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(OracleAggregator)4758": {
+            "label": "contract OracleAggregator",
+            "numberOfBytes": "20"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.ERC20": [
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_balances",
+              "type": "t_mapping(t_address,t_uint256)",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:33",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_allowances",
+              "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:35",
+              "offset": 0,
+              "slot": "1"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_totalSupply",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:37",
+              "offset": 0,
+              "slot": "2"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_name",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:39",
+              "offset": 0,
+              "slot": "3"
+            },
+            {
+              "contract": "ERC20Upgradeable",
+              "label": "_symbol",
+              "type": "t_string_storage",
+              "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:40",
+              "offset": 0,
+              "slot": "4"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "26e68cd0cfe62ac65f69c3d6b6935bdc0970b0bcd2bf220bcf3fddd914aa2303": {
+      "address": "0x1f6BA3cAD5606a6d86d4eC099A0EAfF871520c0E",
+      "txHash": "0xbd000cf49a4422daa3f32a1a9299bfa694ada48ded21f19a936dac778c660b8a",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "tokenBySymbol",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_string_memory_ptr,t_address)",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:13"
+          },
+          {
+            "label": "allTokens",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_address)dyn_storage",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:19"
+          },
+          {
+            "label": "oracleAggregator",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:22"
+          },
+          {
+            "label": "stockTokenImplementation",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:25"
+          },
+          {
+            "label": "usdtTokenAddress",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_address",
+            "contract": "TokenFactory",
+            "src": "contracts/TokenFactory.sol:27"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_address)dyn_storage": {
+            "label": "address[]",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_address)": {
+            "label": "mapping(string => address)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "3eddc69417c0b58aec879299bf55ddbcc872b652a1f8bf077558b26e4b1b3377": {
+      "address": "0x06Ad019B6cA644DeA23245523c3E3f9E2176763a",
+      "txHash": "0x9735c7500dc19edb2c2c1a1c2f93221f8dfa459241bf5cf01c745ee9db94838b",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "_adapters",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_mapping(t_string_memory_ptr,t_address)",
+            "contract": "DefiAggregator",
+            "src": "contracts/DefiAggregator.sol:28"
+          },
+          {
+            "label": "_adapterNames",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "DefiAggregator",
+            "src": "contracts/DefiAggregator.sol:30"
+          },
+          {
+            "label": "feeRateBps",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_uint24",
+            "contract": "DefiAggregator",
+            "src": "contracts/DefiAggregator.sol:34"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_address)": {
+            "label": "mapping(string => address)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "4b25bed3d10a679c10fe54efe986f0d01def74b0c4338a13d88825f91a87fe45": {
+      "address": "0xCFd0dA8b47B772e488890F268Edd0C4989b33A6d",
+      "txHash": "0x4e86d27f64fdba366381e2717b5156602091a2bfa37f49560be13ecb2b39187f",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "aavePool",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "AaveAdapter",
+            "src": "contracts/adapters/AaveAdapter.sol:29"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "AaveAdapter",
+            "src": "contracts/adapters/AaveAdapter.sol:33"
+          },
+          {
+            "label": "aUsdtToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "AaveAdapter",
+            "src": "contracts/adapters/AaveAdapter.sol:37"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "9ef4be5aab6a95beb124ba1a308330275d83b148afd080918de57df81eb28c79": {
+      "address": "0x667D50692A6372A45C532B2Ae36b255349edB926",
+      "txHash": "0x5664b0ca4f69b039894d1743070f6444c023158569cce3aabfedf79dee06c63d",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "cUsdtToken",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "CompoundAdapter",
+            "src": "contracts/adapters/CompoundAdapter.sol:31"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "CompoundAdapter",
+            "src": "contracts/adapters/CompoundAdapter.sol:35"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "748e793cbff7934c0c2c8276fb1aef1c86ea1aa9c0dc6ec6677b9c980b08035c": {
+      "address": "0x6CbDCC295937D775bf2B47D3FC305210cE054779",
+      "txHash": "0x8c5cd2e087f8d5c3f90d1dc0c2ba89b325518dff9dac9a591e4d413805b9a29c",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "curve3Pool",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "CurveAdapter",
+            "src": "contracts/adapters/CurveAdapter.sol:53"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "2f72e12b2d22c5236b196c40a629747f2b31e023c643787cb37f6b566d0ccb4f": {
+      "address": "0x013E609711fd42E0Cd8AaB5bc192F79f4A0D32e9",
+      "txHash": "0x65b90fdd651032c9454bfb4fe2a67033d1581c6959f82add7fceacc1eafb9ccc",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pancakeRouter",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "PancakeAdapter",
+            "src": "contracts/adapters/PancakeAdapter.sol:47"
+          },
+          {
+            "label": "supportedTokens",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "PancakeAdapter",
+            "src": "contracts/adapters/PancakeAdapter.sol:50"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "d3e78ff487127f18ecbab7b1a3196c123deefd97959a782c0f8bb523559417b6": {
+      "address": "0x47AA2AbaeA9BCc574908947d68911A790f420C25",
+      "txHash": "0x945d54b0689b7041541c324e1b8390591c6f701eddf21d6b62b0c6e3d303bd62",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "positionManager",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:34"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:38"
+          },
+          {
+            "label": "wethToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:41"
+          },
+          {
+            "label": "ethUsdPriceFeed",
+            "offset": 0,
+            "slot": "3",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:43"
+          },
+          {
+            "label": "_userPositions",
+            "offset": 0,
+            "slot": "4",
+            "type": "t_mapping(t_address,t_array(t_uint256)dyn_storage)",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:46"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_uint256)dyn_storage": {
+            "label": "uint256[]",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_array(t_uint256)dyn_storage)": {
+            "label": "mapping(address => uint256[])",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "c276df7adc5b6b3e78131b695bce1eb41d4273e5687788e0643c2f5b111701b9": {
+      "address": "0x85fab6d733D13628CeaFCC6FDa0b478095f4eE12",
+      "txHash": "0x96e228f6b0fa4b69efb65c681c3d0ec1c6949d879759c3aa1297ff70813e04cc",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "yearnVault",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "YearnV3Adapter",
+            "src": "contracts/adapters/YearnV3Adapter.sol:54"
+          },
+          {
+            "label": "underlyingToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "YearnV3Adapter",
+            "src": "contracts/adapters/YearnV3Adapter.sol:58"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)417_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)481_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "9f109dacd286ad916bca357d77c7eba396573c9d18803db4c1f934a3e7874a76": {
+      "address": "0x164315a2336977A48a77c211dDaD046319F7F82B",
+      "txHash": "0x11bf5c2f962178f9995e2007d32354bafd5cc81f89a953a68a6985f3643fa4fe",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "positionManager",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:33"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:37"
+          },
+          {
+            "label": "wethToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:39"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "53335113438527572cc0ef3bc2861e8fe02dfaac87afea8922c593b65156b770": {
+      "address": "0x3A4d0ce60aff8c6723A03A054d26a24da9Dc54b0",
+      "txHash": "0x09d47b586016172d99031fabbc4538e402aee51f2a2756988be8a73611765aca",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "positionManager",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:33"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:37"
+          },
+          {
+            "label": "wethToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:39"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "5777aa544d85714fd5ab79ca30d7d72d7728f4193cfb83df7e9b7b4c23a5660b": {
+      "address": "0x952Fe3e14B55e2005EeECf9a0ae441C975a93d55",
+      "txHash": "0x625c54178a93c334f8b620089a40e8961cf60446ef9c28ce35b93ddafaf0c35a",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "curve3Pool",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "CurveAdapter",
+            "src": "contracts/adapters/CurveAdapter.sol:53"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)226_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "233376340340d7e7b00b15a118eeb458cbe50b57daae6b6e35c67eda05dfc305": {
+      "address": "0x8111af1ff18914eCcEFA7E17C4b3eE8e1C721117",
+      "txHash": "0xb80c122907db18085c835e9625a5cd84180bfcced051c53dee4d45a85df740a3",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "yearnVault",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "YearnV3Adapter",
+            "src": "contracts/adapters/YearnV3Adapter.sol:54"
+          },
+          {
+            "label": "underlyingToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "YearnV3Adapter",
+            "src": "contracts/adapters/YearnV3Adapter.sol:58"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "3b2438e1b43dbe4967180857359332dc7369765c01d9c4db2ed99af8cecf0d67": {
+      "address": "0xcfC3C014AD32afDaf6bdacA8f0b7eB6bf8773cFc",
+      "txHash": "0x0d13e7d78564d2f8a8e63e71a3ff46de2255504ef4205952bd800b932c82b43d",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "positionManager",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:33"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:37"
+          },
+          {
+            "label": "wethToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:39"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "013252b5b208efd21641d49ec1b2a899e4dbdd7f2c46ea8d271e9342256db8a5": {
+      "address": "0x97C90641a2EF114965258222273d37E1E7e37571",
+      "txHash": "0xd364eca0e57fc39f1f66f54397e4e6703902d79a5c969d20c9f96ca7df86f47f",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "positionManager",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:33"
+          },
+          {
+            "label": "usdtToken",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:37"
+          },
+          {
+            "label": "wethToken",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_address",
+            "contract": "UniswapV3Adapter",
+            "src": "contracts/adapters/UniswapV3Adapter.sol:39"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "80fbe223f34379cc4ddfc327b4678156c0a8fd75f5e77a6f259d17ed72dbafed": {
+      "address": "0x2e2f798DE8Ed77843bB98C0b394a68064162C656",
+      "txHash": "0x75f1b756e00a695d0635b24af13bc2ddb3281938fe2e7bb82be314b798e79d6f",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pyth",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_contract(IPyth)10456",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:11"
+          },
+          {
+            "label": "symbolToFeedId",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_string_memory_ptr,t_bytes32)",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:14"
+          },
+          {
+            "label": "supportedSymbols",
+            "offset": 0,
+            "slot": "2",
+            "type": "t_array(t_string_storage)dyn_storage",
+            "contract": "OracleAggregator",
+            "src": "contracts/OracleAggregator.sol:17"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_array(t_string_storage)dyn_storage": {
+            "label": "string[]",
+            "numberOfBytes": "32"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(IPyth)10456": {
+            "label": "contract IPyth",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_string_memory_ptr,t_bytes32)": {
+            "label": "mapping(string => bytes32)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    },
+    "1a79722c9b07bdd63af8c57dff5d2b37a1f8669192f2fcddf6dc6ede8b851634": {
+      "address": "0x6D9F22043516e0B88648951F2AC9Aa30F2B78014",
+      "txHash": "0xd46ae3b487727956855643c9f55ebcaf5a22b7eab7bacd00db5bf04cfe20db2f",
+      "layout": {
+        "solcVersion": "0.8.22",
+        "storage": [
+          {
+            "label": "pancakeRouter",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_address",
+            "contract": "PancakeAdapter",
+            "src": "contracts/adapters/PancakeAdapter.sol:47"
+          },
+          {
+            "label": "supportedTokens",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_address,t_bool)",
+            "contract": "PancakeAdapter",
+            "src": "contracts/adapters/PancakeAdapter.sol:50"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_struct(InitializableStorage)73_storage": {
+            "label": "struct Initializable.InitializableStorage",
+            "members": [
+              {
+                "label": "_initialized",
+                "type": "t_uint64",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "_initializing",
+                "type": "t_bool",
+                "offset": 8,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(OwnableStorage)13_storage": {
+            "label": "struct OwnableUpgradeable.OwnableStorage",
+            "members": [
+              {
+                "label": "_owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PausableStorage)224_storage": {
+            "label": "struct PausableUpgradeable.PausableStorage",
+            "members": [
+              {
+                "label": "_paused",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(ReentrancyGuardStorage)288_storage": {
+            "label": "struct ReentrancyGuardUpgradeable.ReentrancyGuardStorage",
+            "members": [
+              {
+                "label": "_status",
+                "type": "t_uint256",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {
+          "erc7201:openzeppelin.storage.ReentrancyGuard": [
+            {
+              "contract": "ReentrancyGuardUpgradeable",
+              "label": "_status",
+              "type": "t_uint256",
+              "src": "@openzeppelin/contracts-upgradeable/utils/ReentrancyGuardUpgradeable.sol:43",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Pausable": [
+            {
+              "contract": "PausableUpgradeable",
+              "label": "_paused",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/utils/PausableUpgradeable.sol:21",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Ownable": [
+            {
+              "contract": "OwnableUpgradeable",
+              "label": "_owner",
+              "type": "t_address",
+              "src": "@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:24",
+              "offset": 0,
+              "slot": "0"
+            }
+          ],
+          "erc7201:openzeppelin.storage.Initializable": [
+            {
+              "contract": "Initializable",
+              "label": "_initialized",
+              "type": "t_uint64",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69",
+              "offset": 0,
+              "slot": "0"
+            },
+            {
+              "contract": "Initializable",
+              "label": "_initializing",
+              "type": "t_bool",
+              "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73",
+              "offset": 8,
+              "slot": "0"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
